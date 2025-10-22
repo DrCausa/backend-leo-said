@@ -1,0 +1,13 @@
+{
+  "name": "drcausa/backend-leo-said",
+  "description": "Plugin de WordPress para carga de fotografías y pedidos fotográficos.",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "AI\\Pedido\\": "includes/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}
